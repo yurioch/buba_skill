@@ -1,0 +1,11 @@
+# Ignore env and secrets
+.env
+.env.*
+*.pem
+secrets/
+
+# Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
